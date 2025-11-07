@@ -1,0 +1,4 @@
+Microsserviços, ou arquitetura de microsserviços, é uma abordagem de arquitetura nativa da nuvem na qual uma aplicação é composta por muitos componentes ou serviços menores, que são acoplados e implementados de forma independente, comunicando-se por APIs.
+A arquitetura tem como estrutura vários serviços pequenos e independentes, podemos ter pequenas equipes de desenvolvimento.
+Os beneficios são que cada serviço pode ser escalado conforme sua demanda, sem afetar os demais, isolamento dos tratamentos de erros.
+A cumunicação entre os microsserviços podem ser feitas em tempo real, por mensagens ou pelo gateway.
